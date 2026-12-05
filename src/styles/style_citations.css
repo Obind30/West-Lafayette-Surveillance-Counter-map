@@ -1,0 +1,41 @@
+#title-container {
+    position: static;
+    padding-bottom: 50px;
+}
+
+#bib-link>h2 {
+    max-width: 650px;
+    margin-inline: auto;
+
+    text-align: center;
+    font-size: 28px;
+    color: white;
+
+    border-bottom: black 2px solid;
+    margin-bottom: 80px;
+}
+
+#bib-link>h2:hover {
+    color: grey;
+    border-bottom: white 2px solid;
+}
+
+.full-entry {
+    padding-bottom: 75px;
+}
+
+.entry-text {
+    max-width: 100%;
+    width: 100%;
+}
+.entry-text > h1:hover {
+    color: grey;
+}
+
+.entry-dropdown {
+    display: block;
+}
+
+.entry-dropdown > p {
+    font-size: 18px;
+}
